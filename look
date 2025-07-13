@@ -1,1 +1,1 @@
-find a* or *z or z* and *a\!
+find . -name "a*" -or -type f -name "*z" -or -type f -name "z*" -and -type f -name "*a\!"
