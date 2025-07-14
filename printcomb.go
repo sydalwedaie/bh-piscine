@@ -5,19 +5,19 @@ import (
 )
 
 func PrintComb() {
-  for i := 48; i < 58; i++ {
-    for j := 48; j < 58; j++ {
-      for k := 48; k < 58; k++ {
-        if i < j && j < k {
-          z01.PrintRune(rune(i))
-          z01.PrintRune(rune(j))
-          z01.PrintRune(rune(k))
-          if i != 55 && j != 58 && k != 59 {
-            z01.PrintRune(',')
-            z01.PrintRune(' ')
-          }
-        }
-      }
-    }
-  }
+ 	for i := '0'; i <= '9'; i++ {
+		for j := '0'; j <= '9'; j++ {
+			for k := '0'; k <= '9'; k++ {
+				if i < j && j < k {
+					z01.PrintRune(i)
+					z01.PrintRune(j)
+					z01.PrintRune(k)
+					if i != 55 && j != 58 && k != 59 {
+						z01.PrintRune(',')
+						z01.PrintRune(' ')
+					}
+				}
+			}
+		}
+	}
 }
