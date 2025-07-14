@@ -1,9 +1,9 @@
 package main
 
-import "github.com/01-edu/z01"
+import "piscine"
 
 func main() {
-	for i := 97; i < 123; i++ {
-		z01.PrintRune(rune(i))
-	}
+	piscine.IsNegative(1)
+	piscine.IsNegative(0)
+	piscine.IsNegative(-1)
 }
