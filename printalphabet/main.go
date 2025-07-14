@@ -1,9 +1,14 @@
 package main
 
-import "github.com/01-edu/z01"
+import (
+	"fmt"
+
+	"github.com/01-edu/z01"
+)
 
 func main() {
 	for i := 97; i < 123; i++ {
 		z01.PrintRune(rune(i))
 	}
+	fmt.Println()
 }
