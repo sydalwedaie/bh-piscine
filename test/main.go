@@ -9,9 +9,6 @@ func main() {
 	a := 13
 	b := 2
 
-	var div int
-	var mod int
-
-	piscine.DivMod(a, b, &div, &mod)
-	fmt.Println(div, mod)
+	piscine.UltimateDivMod(&a, &b)
+	fmt.Println(a, b)
 }
