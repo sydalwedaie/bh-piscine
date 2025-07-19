@@ -15,6 +15,13 @@ func drawLine(x int, edge1, edge2, space string) {
 	fmt.Print("\n")
 }
 
+// c1: top left corner
+// c2: top right corner
+// c3: bottom left corner
+// c4: bottom right corner
+// hb: horizontal bar
+// vb: vertical bar
+// sp: space
 func drawRows(x, y int, c1, c2, c3, c4, hb, vb, sp string) {
 	for i := 0; i < y; i++ {
 		if i == 0 {
