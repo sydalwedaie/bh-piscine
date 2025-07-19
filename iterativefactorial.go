@@ -1,17 +1,22 @@
 package piscine
 
 func IterativeFactorial(nb int) int {
-	if nb == 0 {
-		return 1
-	} else if nb < 0 {
+	if nb < 0 {
 		return 0
 	}
 
-	factorial := 1
-
-	for i := 1; i <= nb; i++ {
-		factorial *= i
+	if nb == 0 || nb == 1 {
+		return 1
 	}
 
-	return factorial
+	result := 1
+	for i := 2; i <= nb; i++ {
+		// Check for potential overflow before multiplication
+		if result > (1<<63-1)/i {
+			return 0
+		}
+		result *= i
+	}
+
+	return result
 }
