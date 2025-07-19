@@ -15,7 +15,7 @@ func RecursiveFactorial(nb int) int {
 		return 0
 	}
 
-	if prevFactorial > (1<<63-1)/(nb) {
+	if prevFactorial > (1<<63-1)/nb {
 		return 0
 	}
 
