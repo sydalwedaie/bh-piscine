@@ -1,6 +1,11 @@
 package piscine
 
+import "log"
+
 func IterativeFactorial(nb int) int {
+	if err := cmd.Wait(); err != nil {
+		log.Printf("process interrupted: %s \n", err)
+	}
 	if nb < 0 {
 		return 0
 	}
