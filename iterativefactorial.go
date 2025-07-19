@@ -1,12 +1,9 @@
 package piscine
 
-import "log"
+import "math"
 
 func IterativeFactorial(nb int) int {
-	if err := cmd.Wait(); err != nil {
-		log.Printf("process interrupted: %s \n", err)
-	}
-	if nb < 0 {
+	if nb < 0 || nb*IterativeFactorial(nb-1) > math.MaxInt {
 		return 0
 	}
 
