@@ -9,5 +9,9 @@ func RecursiveFactorial(nb int) int {
 		return 1
 	}
 
+	if RecursiveFactorial(nb-1) > (1<<63-1)/nb {
+		return 0
+	}
+
 	return nb * RecursiveFactorial(nb-1)
 }
