@@ -5,25 +5,22 @@ func Index(s string, toFind string) int {
 		return 0
 	}
 
-	matchFound := true
-	index := 0
+	index := -1
 
 	for i := 0; i < len(s); i++ {
-		matchFound = true
 		if s[i] == toFind[0] {
 			index = i
+			if len(toFind) == 1 {
+				break
+			}
 			for j := 1; j < len(toFind); j++ {
 				if s[i+j] != toFind[j] {
-					matchFound = false
+					index = -1
 					break
 				}
 			}
 		}
 	}
 
-	if matchFound {
-		return index
-	} else {
-		return -1
-	}
+	return index
 }
