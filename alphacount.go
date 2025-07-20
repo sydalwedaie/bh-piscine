@@ -6,7 +6,7 @@ func AlphaCount(s string) int {
 
 	for _, char := range sRune {
 		if (char >= 65 && char <= 90) ||
-			(char >= 90 && char <= 122) {
+			(char >= 97 && char <= 122) {
 			count++
 		}
 	}
