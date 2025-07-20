@@ -1,0 +1,15 @@
+package piscine
+
+func AlphaCount(s string) int {
+	count := 0
+	sRune := []rune(s)
+
+	for _, char := range sRune {
+		if (char >= 65 && char <= 90) ||
+			(char >= 90 && char <= 122) {
+			count++
+		}
+	}
+
+	return count
+}
