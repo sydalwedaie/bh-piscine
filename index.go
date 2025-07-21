@@ -42,3 +42,13 @@ func Index(s string, toFind string) int {
 	// if it did run, but failed the inner loop, it would still be `-1`.
 	return index
 }
+
+/* Test cases
+
+fmt.Println(piscine.Index("@|Tl|8G8}__3-", "|8"))
+fmt.Println(piscine.Index("BwV6:/jwy,N0)", "wV6:/jw"))
+fmt.Println(piscine.Index("Hello!", "l"))
+fmt.Println(piscine.Index("Salut!", "alu"))
+fmt.Println(piscine.Index("Ola!", "hOl"))
+
+*/
