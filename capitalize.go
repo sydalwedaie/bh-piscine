@@ -4,7 +4,7 @@ func toUpper(s string) string {
 	sRunes := []rune(s)
 
 	for i, r := range sRunes {
-		if IsLower(string(r)) {
+		if isLower(string(r)) {
 			sRunes[i] = r - 32
 		}
 	}
