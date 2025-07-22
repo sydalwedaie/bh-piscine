@@ -66,7 +66,6 @@ func Capitalize(s string) string {
 	output := ""
 
 	for i, c := range s {
-
 		if i == 0 {
 			output += toUpper(string(c))
 		} else if !isAlpha(string(s[i-1])) {
