@@ -1,5 +1,17 @@
 package piscine
 
+func toLower(s string) string {
+	sRunes := []rune(s)
+
+	for i, r := range sRunes {
+		if IsUpper(string(r)) {
+			sRunes[i] = r + 32
+		}
+	}
+
+	return string(sRunes)
+}
+
 func toUpper(s string) string {
 	sRunes := []rune(s)
 
@@ -60,7 +72,7 @@ func Capitalize(s string) string {
 		} else if !isAlpha(string(s[i-1])) {
 			output += toUpper(string(c))
 		} else {
-			output += string(c)
+			output += toLower(string(c))
 		}
 	}
 
