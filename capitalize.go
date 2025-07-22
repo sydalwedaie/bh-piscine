@@ -18,7 +18,31 @@ func isAlpha(s string) bool {
 	for _, r := range sRunes {
 		isNum := r >= 48 && r <= 57
 
-		if !isNum && !IsLower(string(r)) && !IsUpper(string(r)) {
+		if !isNum && !isLower(string(r)) && !isUpper(string(r)) {
+			return false
+		}
+	}
+
+	return true
+}
+
+func isLower(s string) bool {
+	sRunes := []rune(s)
+
+	for _, r := range sRunes {
+		if r < 97 || r > 122 {
+			return false
+		}
+	}
+
+	return true
+}
+
+func isUpper(s string) bool {
+	sRunes := []rune(s)
+
+	for _, r := range sRunes {
+		if r < 65 || r > 90 {
 			return false
 		}
 	}
