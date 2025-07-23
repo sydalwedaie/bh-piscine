@@ -54,8 +54,6 @@ func main() {
 				z01.PrintRune(rune((alphaIndex + asciiValueDiff)))
 			}
 		}
-
+		z01.PrintRune('\n')
 	}
-
-	z01.PrintRune('\n')
 }
