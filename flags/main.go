@@ -38,13 +38,26 @@ func sortElems(elems []rune) []rune {
 func printHelp() {
 	flags := []string{"--insert", "--order"}
 	shortFlags := []string{"-i", "-o"}
-	descriptions := []string{"This flag inserts the string into the string passed as argument.", "This flag will behave like a boolean, if it is called it will order the argument."}
+	descriptions := []string{
+		"This flag inserts the string into the string passed as argument.",
+		"This flag will behave like a boolean, if it is called it will order the argument.",
+	}
 
 	for i, flag := range flags {
 		fmt.Println(flag)
 		fmt.Println("  " + shortFlags[i])
 		fmt.Println("\t " + descriptions[i])
 	}
+}
+
+func isInsert(arg string) bool {
+	for _, c := range arg {
+		if c == '=' {
+			return true
+		}
+	}
+
+	return false
 }
 
 func main() {
@@ -59,7 +72,7 @@ func main() {
 			help = true
 		} else if arg == "--order" || arg == "-o" {
 			order = true
-		} else if arg[1:3] == "-i" {
+		} else if isInsert(arg) {
 			insert = getInsertValue(args[i])
 		} else {
 			string = args[i]
