@@ -15,4 +15,5 @@ func main() {
 		}
 		z01.PrintRune(c)
 	}
+	z01.PrintRune('\n')
 }
