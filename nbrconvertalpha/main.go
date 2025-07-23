@@ -34,22 +34,27 @@ func atoi(s string) int {
 }
 
 func main() {
-	asciiValueDiff := 96
-	args := os.Args[1:]
+	args := os.Args
 
-	if args[0] == "--upper" {
-		asciiValueDiff = 64
-		args = args[1:]
-	}
+	if len(args) > 1 {
+		asciiValueDiff := 96
+		args = os.Args[1:]
 
-	for _, arg := range args {
-		alphaIndex := atoi(arg)
-
-		if alphaIndex < 1 || alphaIndex > 26 {
-			z01.PrintRune(' ')
-		} else {
-			z01.PrintRune(rune((alphaIndex + asciiValueDiff)))
+		if args[0] == "--upper" {
+			asciiValueDiff = 64
+			args = args[1:]
 		}
+
+		for _, arg := range args {
+			alphaIndex := atoi(arg)
+
+			if alphaIndex < 1 || alphaIndex > 26 {
+				z01.PrintRune(' ')
+			} else {
+				z01.PrintRune(rune((alphaIndex + asciiValueDiff)))
+			}
+		}
+
 	}
 
 	z01.PrintRune('\n')
