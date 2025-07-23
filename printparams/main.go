@@ -11,7 +11,6 @@ func main() {
 
 	for _, param := range params {
 		for _, char := range param {
-
 			z01.PrintRune(char)
 		}
 		z01.PrintRune('\n')
