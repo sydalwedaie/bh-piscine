@@ -7,7 +7,6 @@ import (
 )
 
 func isVowel(letter rune) bool {
-
 	vowels := []rune{'a', 'e', 'i', 'o', 'u', 'A', 'E', 'I', 'O', 'U'}
 	for _, v := range vowels {
 		if letter == v {
@@ -25,10 +24,8 @@ func main() {
 	for _, arg := range args {
 		for _, c := range arg {
 			if isVowel(c) {
-
 				vowelsInArgs = append(vowelsInArgs, c)
 			}
-
 		}
 	}
 
@@ -49,5 +46,4 @@ func main() {
 	}
 
 	z01.PrintRune('\n')
-
 }
