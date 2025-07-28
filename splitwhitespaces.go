@@ -5,10 +5,9 @@ func SplitWhiteSpaces(s string) []string {
 	word := ""
 
 	for i, char := range s {
-		if i > 0 && s[i-1] < 33 {
+		if i > 0 && char < 33 && s[i-1] < 33 {
 			continue
-		}
-		if char < 33 {
+		} else if char < 33 {
 			words = append(words, word)
 			word = ""
 		} else if i == len(s)-1 {
