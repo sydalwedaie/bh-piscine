@@ -45,5 +45,4 @@ func main() {
 	z01.PrintRune(',')
 	z01.PrintRune(' ')
 	printPoint('y', points.y)
-
 }
