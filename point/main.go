@@ -13,7 +13,12 @@ func setPoint(ptr *Points) {
 }
 
 func printPoint(pnt Points) {
-	stuff := []rune{'x', ' ', '=', ' ', '4', '2', ',', ' ', 'y', ' ', '=', ' ', '2', '1'}
+	x1 := pnt.x / 10
+	x2 := pnt.x % 10
+	y1 := pnt.y / 10
+	y2 := pnt.y % 10
+
+	stuff := []rune{'x', ' ', '=', ' ', rune(x1 + 48), rune(x2 + 48), ',', ' ', 'y', ' ', '=', ' ', rune(y1 + 48), rune(y2 + 48)}
 
 	for _, item := range stuff {
 		z01.PrintRune(item)
